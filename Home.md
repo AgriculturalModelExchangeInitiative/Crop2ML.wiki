@@ -9,3 +9,4 @@ For more information about this project, please visit [[CropML documentation |ht
 This wiki contains:
 
   - [CropML Git project repositories](wiki/CropML:-repositories)
+  - [Contributing workflow](wiki/CropML:-workflow)
