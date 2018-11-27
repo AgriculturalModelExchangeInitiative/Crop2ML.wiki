@@ -1,5 +1,5 @@
 Contributing Guide
-^^^^^^^^^^^^^^^^^^
+==================
 
 
 This is a wiki for contributing guide on [[Crop2ML|https://github.com/AgriculturalModelExchangeInitiative|Crop2ML]] which is a project of the Agricultural Model Exchange Initiative.
