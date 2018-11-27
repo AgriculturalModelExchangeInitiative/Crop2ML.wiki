@@ -8,7 +8,7 @@ For more information about this project, please visit [[Crop2ML documentation |h
 ----
 This wiki contains:
 
-* [CropML Git project repositories](wiki/CropML:-repositories)
+* [Crop2ML Git project repositories](wiki/CropML:-repositories)
 * [Contributing workflow](wiki/CropML:-workflow)
   - [Fork the project and clone locally](wiki/CropML:-workflow)
   - [Create an upstream remote and sync your local copy](wiki/CropML:-workflow)
