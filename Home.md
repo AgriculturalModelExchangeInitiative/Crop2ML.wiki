@@ -2,11 +2,17 @@ Contributing Guide
 ==================
 
 
-This is a wiki for contributing guide on [[Crop2ML|https://github.com/AgriculturalModelExchangeInitiative|Crop2ML]] which is a project of the Agricultural Model Exchange Initiative (AMEI).
+This is a wiki for contributing guide on Crop Models Markup Language [[(Crop2ML)|https://github.com/AgriculturalModelExchangeInitiative|(Crop2ML)]] which is a project of the Agricultural Model Exchange Initiative (AMEI).
 For more information about this project, please visit [[CropML documentation |https://cropmlformat.readthedocs.io/en/latest/?badge=latest|CropML documentation ]]: 
 
 ----
 This wiki contains:
 
-  - [CropML Git project repositories](wiki/CropML:-repositories)
-  - [Contributing workflow](wiki/CropML:-workflow)
+* [CropML Git project repositories](wiki/CropML:-repositories)
+* [Contributing workflow](wiki/CropML:-workflow)
+  - [Fork the project and clone locally](wiki/CropML:-workflow)
+  - [Create an upstream remote and sync your local copy](wiki/CropML:-workflow)
+  - [Add model, library, tool on a branch](wiki/CropML:-workflow)
+  - [Create a new Pull Request ](wiki/CropML:-workflow)
+  - [Make issues](wiki/CropML:-workflow)
+
