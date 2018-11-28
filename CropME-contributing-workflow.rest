@@ -21,10 +21,11 @@ with SSH_Clone_URL the SSH Clone URL of the main repository
 
 Create a new branch
 ^^^^^^^^^^^^^^^^^^^
-It is recommended to create a new branch to put each part of your work. Before you create it, be sure that you have all the upstream changes (main github project) from the origin master:
- git checkout master (to branch on master)::
+It is recommended to create a new branch to put each part of your work. Before you create it, be sure that you have all the upstream changes (main github project) from the origin master::
+ git checkout master (to branch on master)
  git pull upstream master (to synchronize with the main project) 
-To create a new branch and access to it:
+
+To create a new branch and access to it::
  git checkout -b new_branch
 
 Add a CropML DTD, a model unit, a tool, a library or any file/repository on a branch and write commit message
