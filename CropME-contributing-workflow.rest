@@ -8,6 +8,8 @@ The following steps are common to the contribution to any CropME repository and 
 Fork a CropME project repository & clone locally
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 You have to fork any CropME repository to obtain its copy in your github account. After accessing to `CropME Github project <https://github.com/AgriculturalModelExchangeInitiative/>`_ ,  select one repository and just click on “Fork” button in Github.
+You click on “clone and download” button on your github account and copy the SSH clone URL, and you clone it by this command:
+
 
 Create an upstream remote and sync your local copy
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -15,11 +17,20 @@ Create an upstream remote and sync your local copy
 Add a model unit, a tool, a library or any file/repository on a branch and write commit message
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Push to your origin repository on the new_branch
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Push your branch to your origin repository 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Create a new pull request
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Respond to any pull request and give your feedback
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+pull a remote branch from a fork repository of an AMEI member
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Make issues
 ^^^^^^^^^^^
 
-Update CropML documentation
+Update the documentation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
