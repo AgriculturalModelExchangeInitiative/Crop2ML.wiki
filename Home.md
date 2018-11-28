@@ -7,6 +7,7 @@ For more information about this project, please visit [[Crop2ML documentation |h
 
 ----
 This wiki contains:
+------------------
 
 * [Crop2ML Git project repositories](wiki/CropML:-repositories)
 * [Contributing workflow](wiki/CropML:-workflow)
@@ -18,6 +19,7 @@ This wiki contains:
 
 ------
 AMEI Community site:
+-------------------
 - SiriusQuality: http://www1.clermont.inra.fr/siriusquality/
 - BIOMA: http://bioma.jrc.ec.europa.eu/ 
 - SIMPLACE: http://www.simplace.net/Joomla/
