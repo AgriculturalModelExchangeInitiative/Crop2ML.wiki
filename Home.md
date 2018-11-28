@@ -13,7 +13,7 @@ For more information about this language, please visit [[Crop2ML documentation |
 This wiki contains
 -----------------
 
-* [[CropME Github project repositories|CropME Github project repositories|CropME Github project repositories]]
+* [[CropME Git project repositories|CropME Git project repositories|CropME Git project repositories]]
 
 
 * [[Contributing workflow|CropME contributing workflow|Contributing workflow]]
