@@ -19,8 +19,11 @@ of local copy::
   git remote add upstream SSH_Clone_URL
 with SSH_Clone_URL the SSH Clone URL of the main repository
 
-Add a model unit, a tool, a library or any file/repository on a branch and write commit message
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Add a CropML DTD, a model unit, a tool, a library or any file/repository on a branch and write commit message
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+You select the repository in which you want to contribute. For example, if you want to update CropML DTD,
+you choose CropML repository and add its update::
+ git add modelunit.dtd
 
 Push your branch to your origin repository 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
