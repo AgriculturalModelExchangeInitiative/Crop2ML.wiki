@@ -8,13 +8,13 @@ For more information about this language, please visit [[Crop2ML documentation |
 This wiki contains:
 ------------------
 
-* [Crop2ML Git project repositories](wiki/CropML:-repositories)
-* [Contributing workflow](wiki/CropML:-workflow)
-  - [Fork the project and clone locally](wiki/CropML:-workflow)
-  - [Create an upstream remote and sync your local copy](wiki/CropML:-workflow)
-  - [Add model, library, tool on a branch](wiki/CropML:-workflow)
-  - [Create a new Pull Request ](wiki/CropML:-workflow)
-  - [Make issues](wiki/CropML:-workflow)
+* [CropME Git project repositories](wiki/CropME Repositories)
+* [Contributing workflow](wiki/CropME contributing workflow)
+  - [Fork the project and clone locally](wiki/CropME contributing workflow)
+  - [Create an upstream remote and sync your local copy](wiki/CropME contributing workflow)
+  - [Add model, library, tool on a branch](wiki/CropME contributing workflow)
+  - [Create a new Pull Request ](wiki/CropME contributing workflow)
+  - [Make issues](wiki/CropME contributing workflow)
 
 ------
 AMEI Community site:
