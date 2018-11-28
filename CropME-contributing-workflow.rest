@@ -39,7 +39,8 @@ if you want to update CropML DTD, you choose CropML
 repository and add its update::
  git add modelunit.dtd
 
-Write a commit message::
+Write a commit 
+message::
  git commit -m “commit message”
 
 Push your branch to your origin repository 
