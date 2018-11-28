@@ -97,4 +97,4 @@ for the collaborative writing of online documentation, the automatic generation
 of parts of the document and its regular update allowing a good integration 
 in the process of development of the project.
 To contribute on CropML documentation, you are invited to update the files contained
-in _`docs directory <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc>`_.
+in `docs directory <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc>`_.
