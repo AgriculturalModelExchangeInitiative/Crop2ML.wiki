@@ -45,7 +45,8 @@ message::
 
 Push your branch to your origin repository 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-To update your branch of your fork repository::
+To update your branch in your 
+fork repository::
  git push origin name_branch
 Sometimes this step can generate an error message. This is when there is a difference between the remote and the local repository. 
 To address this,  pull the latest changes before updating::
@@ -53,17 +54,41 @@ To address this,  pull the latest changes before updating::
 
 Create a new pull request
 ^^^^^^^^^^^^^^^^^^^^^^^^^
-After pushing your changes on your Github fork, you send a pull request by clicking “**New Pull Request**” button in your account. This allows AMEI team to review your change and discuss together on the potential changes before pushing them on the main repository. You select the reviewers in the right of the page and write some comments to explain your changes or contribution
+After pushing your changes on your Github fork, you send a pull request 
+by clicking “**New Pull Request**” button in your account.
+ This allows AMEI team to review your change and discuss 
+together on the potential changes before pushing them on 
+the main repository. You select the reviewers in the right of 
+he page and write some comments to explain your changes or contribution
 
 Respond to any pull request and give your feedback
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-This part is very important. The faster the team reacts the faster the branches will be merged with the master branch and the work will evolve. After a member requests some feedbacks, you click on the request in the main project and add some comments about it.
+This part is very important. The faster the team reacts the faster the branches 
+will be merged with the master branch and the work will evolve. After 
+a member requests some feedbacks, you click on the request in the main 
+project and add some comments about it.
 
-pull a remote branch from a fork repository of an AMEI member
+Pull a remote branch from a fork repository of an AMEI member
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+If the changes are not reviewed and merged on the main repository, 
+it won’t be possible to pull from the main repository.
+ But we need to check out a new branch and test the changes 
+(model unit added for eg) to review or make some process 
+from your local repository::
+ git checkout -b membername-newbranch master
+
+ git pull https://github.com/membername/xml_representation.git newbranch
 
 Make issues
 ^^^^^^^^^^^
+Make issues by clicking on “New Issue” in the main project to share
+any problems, tasks or future work that we are required to think about. 
+This can be for:
+ - Bug
+ - Enhancement
+ - Help
+ - Question
+ - Future work
 
 Update the documentation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
