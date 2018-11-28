@@ -99,10 +99,10 @@ in the process of development of the project.
 To contribute on CropML documentation, you are invited to update the files contained
 in `"doc" directory <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc>`_.
 
-- `"index.rst"  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_ file contains the table of contents of CropML documentation. It can be modified by deleting or  inserting other titles and referencing it by the relative path of the file that describes the content of the title ( eg: “<user/name_of_the_file.rst>. The “doc” document contains all these files. 
-- `"overview file"  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_: describes the definition of CropML and the motivation of the project
-- `"description file"  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_: describe the features of CropML structure and is intended to be the technical document of CropML;
-- `"usecase file"  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_: is used to provide the description of model contained in the project repository.
-- `"publication file"  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_: to share all publications related to CropML project.
+- `index.rst  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_ file contains the table of contents of CropML documentation. It can be modified by deleting or  inserting other titles and referencing it by the relative path of the file that describes the content of the title ( eg: “<user/name_of_the_file.rst>. The “doc” document contains all these files. 
+- `overview file  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_: describes the definition of Crop2ML and the motivation of the project
+- `description file  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_: describe the features of CropML structure and is intended to be the technical document of Crop2ML;
+- `usecase file  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_: is used to provide the description of model contained in the project repository.
+- `publication file  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_: to share all publications related to the project.
 These files is written in reStructured Text (rst) markup language. For information about this language, please visit this site http://gdrcorelec.ups-tlse.fr/files/Sphinx/build/html/rst.html
 
