@@ -14,7 +14,8 @@ You change SSH_Clone_URL by the copied link.
 
 Create an upstream remote and synchronize with your local copy
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-You need to synchronize the local copy with the original project to allow the update of local copy
+You need to synchronize the local copy with the original project to allow the update 
+of local copy::
   git remote add upstream SSH_Clone_URL
 with SSH_Clone_URL the SSH Clone URL of the main repository
 
