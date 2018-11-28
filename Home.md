@@ -9,8 +9,9 @@ This project aims to define a new crop modeling language called **Crop2ML** that
 For more information about this language, please visit [[Crop2ML documentation |https://cropmlformat.readthedocs.io/en/latest/?badge=latest|Crop2ML documentation ]]: 
 
 ----
-This wiki contains:
-^^^^^^^^^^^^^^^^^^
+
+This wiki contains
+-----------------
 
 * [CropME Git project repositories](wiki/CropME_Repositories)
 
@@ -23,7 +24,8 @@ This wiki contains:
 
 ------
 AMEI Community site:
-^^^^^^^^^^^^^^^^^^^
+--------------------
+
 - SiriusQuality: http://www1.clermont.inra.fr/siriusquality/
 - BIOMA: http://bioma.jrc.ec.europa.eu/ 
 - SIMPLACE: http://www.simplace.net/Joomla/
