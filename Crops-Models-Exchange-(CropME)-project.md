@@ -10,7 +10,7 @@ This wiki contains:
 
 * [CropME Git project repositories](wiki/CropME_Repositories)
 * [Contributing workflow](wiki/CropME contributing workflow)
-  - [Fork the project and clone locally|CropME contributing workflow| Fork the project and clone locally]
+  - [[Fork the project and clone locally|CropME contributing workflow| Fork the project and clone locally]]
   - [Fork the project and clone locally](wiki/CropME contributing workflow)
   - [Create an upstream remote and sync your local copy](wiki/CropME contributing workflow)
   - [Add model, library, tool on a branch](wiki/CropME contributing workflow)
