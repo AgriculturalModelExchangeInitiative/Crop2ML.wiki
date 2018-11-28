@@ -10,3 +10,5 @@ This project contains a github repository for:
 
 # each translator tools
  * `PyCrop2ML repository <https://github.com/AgriculturalModelExchangeInitiative/PyCrop2ML>`_
+
+# `Crop Model MetaLanguage (Crop2ML) specifications <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML>`_
