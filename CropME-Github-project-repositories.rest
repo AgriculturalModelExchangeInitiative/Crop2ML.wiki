@@ -4,9 +4,9 @@
 
 This project contains a github repository for:
 
-#. each crop model components
+# each crop model components
  * `Sirius Quality Energy Balance Model repository <https://github.com/AgriculturalModelExchangeInitiative/SQ_Energy_Balance>`_
  * `Sirius Quality Wheat Phenology Model repository <https://github.com/AgriculturalModelExchangeInitiative/SQ_Wheat_Phenology>`_
 
-#. each translator tools
+# each translator tools
  * `PyCrop2ML repository <https://github.com/AgriculturalModelExchangeInitiative/PyCrop2ML>`_
