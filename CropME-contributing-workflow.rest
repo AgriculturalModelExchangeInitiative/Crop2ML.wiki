@@ -103,6 +103,6 @@ in `"doc" directory <https://github.com/AgriculturalModelExchangeInitiative/Crop
 - `"overview file"  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_: describes the definition of CropML and the motivation of the project
 - `"description file"  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_: describe the features of CropML structure and is intended to be the technical document of CropML;
 - `"usecase file"  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_: is used to provide the description of model contained in the project repository.
-- '"publication file"  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_: to share all publications related to CropML project.
+- `"publication file"  <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc/user>`_: to share all publications related to CropML project.
 These files is written in reStructured Text (rst) markup language. For information about this language, please visit this site http://gdrcorelec.ups-tlse.fr/files/Sphinx/build/html/rst.html
 
