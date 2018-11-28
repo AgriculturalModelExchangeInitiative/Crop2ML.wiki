@@ -17,5 +17,14 @@ This wiki contains:
   - [Make issues](wiki/CropML:-workflow)
 
 ------
+AMEI Community site:
+- SiriusQuality: http://www1.clermont.inra.fr/siriusquality/
+- BIOMA: http://bioma.jrc.ec.europa.eu/ 
+- SIMPLACE: http://www.simplace.net/Joomla/
+- RECORD: https://www6.inra.fr/record
+- OPENALEA: http://openalea.gforge.inria.fr/dokuwiki/doku.php
+- DSSAT: https://dssat.net/
+- APSIM: http://www.apsim.info/
+------
 If you'd like to join this project, please email Cyrille <cyrille.midingoyi@inra.fr>.
 
