@@ -1,1 +1,0 @@
-**GitHub** is used for sharing models,  and data for all bio.tools-related projects:
