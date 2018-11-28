@@ -1,6 +1,7 @@
 Contributors are invited to follow this process to interact with the project and allows an effective collaboration work.
+The following steps are common to the contribution to any CropME repository.
 
-The following steps are common to the contribution to any CropME repository and are defined from the main rules in Rob `Allen’s article <https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project>`_
+For more information on github project contribution, please see Rob `Allen’s article <https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project>`_
 
 .. contents::
 
@@ -21,7 +22,7 @@ with SSH_Clone_URL the SSH Clone URL of the main repository
 
 Create a new branch
 ^^^^^^^^^^^^^^^^^^^
-It is recommended to create a new branch to put each part of your work. Before you create it, be sure that you have all the upstream changes (main github project) 
+It is recommended to create a new branch to put each part of your work. Before creating it, be sure that you have all the upstream changes (main github project) 
 from the origin master::
  git checkout master (to branch on master)
  
