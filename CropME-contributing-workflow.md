@@ -1,4 +1,8 @@
-..contents::
+.. contents::
+
+What is the relation between Cython and Pyrex? Are the barriers between the two based on technical direction? Differing goals?
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 
 Fork the project & clone locally
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
