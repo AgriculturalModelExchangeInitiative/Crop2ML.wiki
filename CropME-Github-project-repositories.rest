@@ -12,3 +12,5 @@ This project contains a github repository for:
  * `PyCrop2ML repository <https://github.com/AgriculturalModelExchangeInitiative/PyCrop2ML>`_
 
 * `Crop Model MetaLanguage (Crop2ML) specifications <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML>`_
+
+* Librairies
