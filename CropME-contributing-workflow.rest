@@ -1,5 +1,7 @@
 .. contents::
 
+Contributors are invited to follow this process to interact with the project and allows an effective collaboration work
+
 Fork the project & clone locally
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Create an upstream remote and sync your local copy
