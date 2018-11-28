@@ -1,4 +1,4 @@
-.. contents::
+..contents::
 
 Fork the project & clone locally
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
