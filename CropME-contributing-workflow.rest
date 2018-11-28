@@ -7,8 +7,10 @@ The following steps are common to the contribution to any CropME repository and 
 
 Fork the project & clone locally
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ghgghh
 Create an upstream remote and sync your local copy
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+hffvughbjb
 
 Add a model unit or any file/repository on a branch and write commit message
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
