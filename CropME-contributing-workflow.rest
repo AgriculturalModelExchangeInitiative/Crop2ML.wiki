@@ -5,8 +5,9 @@ The following steps are common to the contribution to any CropME repository and 
 .. contents::
 
 
-Fork the project & clone locally
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Fork a CropME project repository & clone locally
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+You have to fork any CropME repository to obtain its copy in your github account. After accessing to `CropME Github project <https://github.com/AgriculturalModelExchangeInitiative/>`_ ,  select one repository and just click on “Fork” button in Github.
 
 Create an upstream remote and sync your local copy
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
