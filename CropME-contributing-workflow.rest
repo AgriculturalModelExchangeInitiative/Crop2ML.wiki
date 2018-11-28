@@ -32,7 +32,7 @@ To create a new branch and
 access to it::
  git checkout -b new_branch
 
-Update CropML DTD, model unit, a tool, a library or any file/repositoryon a branch and write commit message
+Update Crop2ML DTD, model unit, a tool, a library or any file/repositoryon a branch and write commit message
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 You select the repository in which you want to contribute. For example, 
 if you want to update CropML DTD, you choose CropML 
