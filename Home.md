@@ -17,5 +17,4 @@ This wiki contains:
   - [Make issues](wiki/CropML:-workflow)
 
 ------
-If you'd like to join this project, please email Cyrille <mailto:cyrille.midingoyi@inra.fr>_
- `email Jon <mailto:jison@bioinformatics.dtu.dk>`_).
+If you'd like to join this project, please email Cyrille <mailto:cyrille.midingoyi@inra.fr>.
