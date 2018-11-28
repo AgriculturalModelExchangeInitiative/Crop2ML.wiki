@@ -16,3 +16,5 @@ This wiki contains:
   - [Create a new Pull Request ](wiki/CropML:-workflow)
   - [Make issues](wiki/CropML:-workflow)
 
+------
+If you'd like to join this project, please `email Cyrille <mailto:cyrille.midingoyi@inra.fr>`_)
