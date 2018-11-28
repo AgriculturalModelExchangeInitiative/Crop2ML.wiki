@@ -18,4 +18,4 @@ This wiki contains:
 
 ------
 If you'd like to join this project, please .
-If you'd like a sifterapp account, please `email Jon <mailto:jison@bioinformatics.dtu.dk>`_).
+If you'd like a sifterapp account, please `_email Jon <mailto:jison@bioinformatics.dtu.dk>`_).
