@@ -1,3 +1,6 @@
 .. note::
 
 **GitHub** is used for sharing crops models components, tools, librairies and CropML specifications for CropME project.
+
+This project contains a github repository for:
+#. each crop model components
