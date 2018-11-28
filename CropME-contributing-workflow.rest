@@ -56,7 +56,7 @@ Create a new pull request
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 After pushing your changes on your Github fork, you send a pull request 
 by clicking “**New Pull Request**” button in your account.
- This allows AMEI team to review your change and discuss 
+This allows AMEI team to review your change and discuss 
 together on the potential changes before pushing them on 
 the main repository. You select the reviewers in the right of 
 he page and write some comments to explain your changes or contribution
@@ -72,7 +72,7 @@ Pull a remote branch from a fork repository of an AMEI member
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 If the changes are not reviewed and merged on the main repository, 
 it won’t be possible to pull from the main repository.
- But we need to check out a new branch and test the changes 
+But we need to check out a new branch and test the changes 
 (model unit added for eg) to review or make some process 
 from your local repository::
  git checkout -b membername-newbranch master
@@ -92,3 +92,9 @@ This can be for:
 
 Update the documentation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The project benefits from the possibilities offered by the github platform 
+for the collaborative writing of online documentation, the automatic generation 
+of parts of the document and its regular update allowing a good integration 
+in the process of development of the project.
+To contribute on CropML documentation, you are invited to update the files contained
+in _`docs directory <https://github.com/AgriculturalModelExchangeInitiative/Crop2ML/tree/master/doc>`_.
