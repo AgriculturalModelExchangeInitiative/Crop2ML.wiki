@@ -10,7 +10,7 @@ Fork a CropME project repository & clone locally
 You have to fork any CropME repository to obtain its copy in your github account. After accessing to `CropME Github project <https://github.com/AgriculturalModelExchangeInitiative/>`_ ,  select one repository and just click on “Fork” button in Github.
 You click on “clone and download” button on your github account and copy the SSH clone URL, and you clone it by this command::
  git clone https://github.com/cyrillemidingoyi/crop2ml.git
-
+You change the username "cyrillemidingoyi" by your username.
 
 Create an upstream remote and synchronize with your local copy
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
