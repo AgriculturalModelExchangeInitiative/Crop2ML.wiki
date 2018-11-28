@@ -8,27 +8,17 @@ The following steps are common to the contribution to any CropME repository and 
 Fork the project & clone locally
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-ghgghh
 Create an upstream remote and sync your local copy
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-hffvughbjb
 
 Add a model unit or any file/repository on a branch and write commit message
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-dfezfezfg
 Push to your origin repository on the new_branch
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-bhgbgdbgt
 
 Make issues
 ^^^^^^^^^^^
 
-fvbdqbfqsd
-
 Update CropML documentation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-yhreyyt,yt,
