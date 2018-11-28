@@ -1,7 +1,6 @@
 .. note::
 
-**GitHub** is used for sharing crop
- models components, tools, librairies and CropML specifications for CropME project.
+**GitHub** is used for sharing crop models components, tools, librairies and CropML specifications for CropME project.
 
 This project contains a github repository for:
 
@@ -10,4 +9,4 @@ This project contains a github repository for:
  * `Sirius Quality Wheat Phenology Model repository <https://github.com/AgriculturalModelExchangeInitiative/SQ_Wheat_Phenology>`_
 
 #. each translator tools
- * `_PyCrop2ML repository <https://github.com/AgriculturalModelExchangeInitiative/PyCrop2ML>`_
+ * `PyCrop2ML repository <https://github.com/AgriculturalModelExchangeInitiative/PyCrop2ML>`_
