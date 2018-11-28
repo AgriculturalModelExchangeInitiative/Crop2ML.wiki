@@ -37,15 +37,24 @@ Add a CropML DTD, a model unit, a tool, a library or any file/repository on a br
 You select the repository in which you want to contribute. For example, if you want to update CropML DTD,
 you choose CropML repository and add its update::
  git add modelunit.dtd
+Write a commit message::
+ git commit -m “commit message”
 
 Push your branch to your origin repository 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+To update your branch of your fork repository::
+ git push origin name_branch
+Sometimes this step can generate an error message. This is when there is a difference between the remote and the local repository. 
+To address this,  pull the latest changes before updating::
+ git pull origin name_branch
 
 Create a new pull request
 ^^^^^^^^^^^^^^^^^^^^^^^^^
+After pushing your changes on your Github fork, you send a pull request by clicking “**New Pull Request**” button in your account. This allows AMEI team to review your change and discuss together on the potential changes before pushing them on the main repository. You select the reviewers in the right of the page and write some comments to explain your changes or contribution
 
 Respond to any pull request and give your feedback
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+This part is very important. The faster the team reacts the faster the branches will be merged with the master branch and the work will evolve. After a member requests some feedbacks, you click on the request in the main project and add some comments about it.
 
 pull a remote branch from a fork repository of an AMEI member
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
