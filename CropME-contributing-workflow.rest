@@ -34,8 +34,7 @@ access to it::
 
 Add a CropML DTD, a model unit, a tool, a library or any file/repository 
 on a branch and write commit message
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 You select the repository in which you want to contribute. For example, 
 if you want to update CropML DTD, you choose CropML 
 repository and add its update::
