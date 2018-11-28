@@ -1,9 +1,8 @@
 Contributors Guide
 ==================
 
-
-This is a wiki for contributing guide on Crop Models Markup Language [[(Crop2ML)|https://github.com/AgriculturalModelExchangeInitiative|(Crop2ML)]] which is a project of the Agricultural Model Exchange Initiative (AMEI).
-For more information about this project, please visit [[Crop2ML documentation |https://cropmlformat.readthedocs.io/en/latest/?badge=latest|Crop2ML documentation ]]: 
+This is a wiki for contributing guide on Crop Models Exchange [[(CropME)|https://github.com/AgriculturalModelExchangeInitiative|(CropME)]] which is a project of Agricultural Models Exchange Initiative (AMEI). This project aims to define a new modeling language to represent and exchange crop models components between crop simulating and modeling platform.
+For more information about this project, please visit [[CropME documentation |https://cropmlformat.readthedocs.io/en/latest/?badge=latest|Crop2ML documentation ]]: 
 
 ----
 This wiki contains:
