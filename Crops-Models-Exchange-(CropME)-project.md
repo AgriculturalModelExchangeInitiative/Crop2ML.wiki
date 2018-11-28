@@ -8,7 +8,7 @@ For more information about this language, please visit [[Crop2ML documentation |
 This wiki contains:
 ------------------
 
-* [CropME Git project repositories](wiki/CropME Repositories)
+* [CropME Git project repositories](wiki/CropME_Repositories)
 * [Contributing workflow](wiki/CropME contributing workflow)
   - [Fork the project and clone locally](wiki/CropME contributing workflow)
   - [Create an upstream remote and sync your local copy](wiki/CropME contributing workflow)
