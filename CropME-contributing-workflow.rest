@@ -75,9 +75,9 @@ it won’t be possible to pull from the main repository.
 But we need to check out a new branch and test the changes 
 (model unit added for eg) to review or make some process 
 from your local repository::
- git checkout -b membername-newbranch master
+ git checkout -b username-newbranch master
 
- git pull https://github.com/membername/xml_representation.git newbranch
+ git pull https://github.com/username/xml_representation.git newbranch
 
 Make issues
 ^^^^^^^^^^^
