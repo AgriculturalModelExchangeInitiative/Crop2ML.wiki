@@ -1,4 +1,4 @@
-Contributors are invited to follow this process to interact with the project and allows an effective collaboration work.
+Contributors are invited to follow the process below to interact with the project and allows an effective collaboration work.
 The following steps are common to the contribution to any CropME repository.
 
 For more information on github project contribution, please see Rob `Allen’s article <https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project>`_
