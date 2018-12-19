@@ -30,7 +30,7 @@ AMEI Community site:
 - BIOMA: http://bioma.jrc.ec.europa.eu/ 
 - SIMPLACE: http://www.simplace.net/Joomla/
 - RECORD: https://www6.inra.fr/record
-- OPENALEA: http://openalea.gforge.inria.fr/dokuwiki/doku.php
+- OpenAlea: http://openalea.gforge.inria.fr
 - DSSAT: https://dssat.net/
 - APSIM: http://www.apsim.info/
 ------
